@@ -1,6 +1,6 @@
 # Muhammad Yaseen Ladies Tailoring: demo website
 
-A static, bilingual (English / Arabic) one-page site for **Muhammad Yaseen Ladies Tailoring**, Meena Bazaar, opposite Hussaini Zehra Mosque, Bur Dubai.
+A static, bilingual (English / Arabic) one-page site for **Muhammad Yaseen Ladies Tailoring**, Shop No. 5, Al Sharafi Building, Meena Bazaar, opp. Irani Mosque, near Sharaf DG Metro.
 
 - **Live demo:** https://tanish0212.github.io/muhammad-yaseen-tailoring-demo/
 - **Counter poster (A5, printable):** https://tanish0212.github.io/muhammad-yaseen-tailoring-demo/poster.html

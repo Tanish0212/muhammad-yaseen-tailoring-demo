@@ -16,7 +16,7 @@ const SHOP = {
   "reviewsUrl": "https://search.google.com/local/reviews?placeid=ChIJGVqVybxDXz4RK8X5Phdu-zM",
   "mapEmbedUrl": "https://maps.google.com/maps?q=Muhammad%20Yaseen%20Ladies%20Tailoring%2C%20Meena%20Bazaar%2C%20Bur%20Dubai&output=embed",
   "address": {
-    "street": "Meena Bazaar, opposite Hussaini Zehra Mosque, Bur Dubai",
+    "street": "Shop No. 5, Al Sharafi Building, Meena Bazaar, opp. Irani Mosque, near Sharaf DG Metro",
     "city": "Dubai",
     "country": "AE"
   },
@@ -142,6 +142,18 @@ const SHOP = {
   "services": [
     {
       "en": {
+        "name": "Western tailoring",
+        "desc": "Western-style clothing tailored to your measurements.",
+        "ask": "Western tailoring"
+      },
+      "ar": {
+        "name": "خياطة الملابس الغربية",
+        "desc": "خياطة ملابس بالطراز الغربي حسب مقاساتك.",
+        "ask": "خياطة الملابس الغربية"
+      }
+    },
+    {
+      "en": {
         "name": "Pakistani & Indian suits",
         "desc": "Suits stitched to your measurements.",
         "ask": "Pakistani or Indian suits"
@@ -166,14 +178,14 @@ const SHOP = {
     },
     {
       "en": {
-        "name": "Embroidery",
-        "desc": "Embroidery work for your outfits.",
-        "ask": "embroidery"
+        "name": "Embroidery & Designing",
+        "desc": "Embroidery and design for your outfits.",
+        "ask": "embroidery and designing"
       },
       "ar": {
-        "name": "التطريز",
-        "desc": "أعمال التطريز لملابسك.",
-        "ask": "التطريز"
+        "name": "التطريز والتصميم",
+        "desc": "تطريز وتصميم الملابس.",
+        "ask": "التطريز والتصميم"
       }
     },
     {
@@ -240,7 +252,7 @@ const SHOP = {
       "footerContact": "Contact",
       "credit": "Website by {credit}",
       "pageTitle": "Muhammad Yaseen Ladies Tailoring · Ladies tailoring · Meena Bazaar",
-      "metaDescription": "Ladies tailoring in Meena Bazaar: Pakistani and Indian suits, sarees, embroidery and urgent alterations. Rated 5.0 on Google.",
+      "metaDescription": "Ladies tailoring in Meena Bazaar: Pakistani and Indian suits, sarees, Western tailoring, embroidery and designing, and urgent alterations. Rated 5.0 on Google.",
       "demoBanner": "Demo preview – made for Muhammad Yaseen Ladies Tailoring. Not the official website yet.",
       "heroName": "Muhammad Yaseen",
       "waMessage": "Hello Muhammad Yaseen, I found you on your website and I'd like to ask about your services.",
@@ -258,11 +270,12 @@ const SHOP = {
       ],
       "brandName": "Muhammad Yaseen",
       "kicker": "Ladies tailoring · Meena Bazaar",
-      "heroPlace": "Meena Bazaar, opposite Hussaini Zehra Mosque",
-      "intro": "Ladies tailoring in Meena Bazaar: Pakistani and Indian suits, sarees, embroidery and urgent alterations.",
+      "heroPlace": "Shop No. 5, Al Sharafi Building, Meena Bazaar",
+      "intro": "Ladies tailoring in Meena Bazaar: Pakistani and Indian suits, sarees, Western tailoring, embroidery and designing, and urgent alterations.",
       "addressLines": [
-        "Meena Bazaar, opposite Hussaini Zehra Mosque",
-        "Bur Dubai, Dubai"
+        "Shop No. 5, Al Sharafi Building",
+        "Meena Bazaar, opp. Irani Mosque",
+        "Near Sharaf DG Metro"
       ],
       "servicesIntro": "Tap any one to ask about it on WhatsApp.",
       "footerTag": "Ladies tailoring in Meena Bazaar, Bur Dubai."
@@ -317,7 +330,7 @@ const SHOP = {
       "footerContact": "تواصل معنا",
       "credit": "تصميم الموقع: {credit}",
       "pageTitle": "محمد ياسين للخياطة النسائية · خياطة نسائية · مينا بازار",
-      "metaDescription": "خياطة نسائية في مينا بازار: بدلات باكستانية وهندية، وساري، وتطريز، وتعديلات عاجلة. تقييم 5.0 على جوجل.",
+      "metaDescription": "خياطة نسائية في مينا بازار: بدلات باكستانية وهندية، وساري، وخياطة الملابس الغربية، والتطريز والتصميم، والتعديلات العاجلة. تقييم 5.0 على جوجل.",
       "demoBanner": "نسخة تجريبية – صُممت خصيصًا من أجل محمد ياسين للخياطة النسائية. هذا ليس الموقع الرسمي بعد.",
       "heroName": "محمد ياسين",
       "waMessage": "مرحبًا محمد ياسين، وجدتكم عبر موقعكم الإلكتروني وأودّ الاستفسار عن خدماتكم.",
@@ -335,16 +348,30 @@ const SHOP = {
       ],
       "brandName": "محمد ياسين",
       "kicker": "خياطة نسائية · مينا بازار",
-      "heroPlace": "مينا بازار، مقابل مسجد حسيني زهراء",
-      "intro": "خياطة نسائية في مينا بازار: بدلات باكستانية وهندية، وساري، وتطريز، وتعديلات عاجلة.",
+      "heroPlace": "محل رقم 5، مبنى الشرفي، مينا بازار",
+      "intro": "خياطة نسائية في مينا بازار: بدلات باكستانية وهندية، وساري، وخياطة الملابس الغربية، والتطريز والتصميم، والتعديلات العاجلة.",
       "addressLines": [
-        "مينا بازار، مقابل مسجد حسيني زهراء",
+        "محل رقم 5، مبنى الشرفي، مينا بازار، مقابل المسجد الإيراني، بالقرب من مترو شرف دي جي",
         "بر دبي، دبي"
       ],
       "servicesIntro": "اضغطي على أي خدمة لتسألي عنها عبر واتساب.",
       "footerTag": "خياطة نسائية في مينا بازار، بر دبي."
     }
-  }
+  },
+  "contacts": [
+    {
+      "en": "Manager Raheel Ali",
+      "ar": "المدير راحيل علي",
+      "display": "+971 50 292 9913",
+      "href": "https://wa.me/971502929913"
+    },
+    {
+      "en": "Master Muhammad Yaseen",
+      "ar": "المعلم محمد ياسين",
+      "display": "+971 55 213 9392",
+      "href": "https://wa.me/971552139392"
+    }
+  ]
 };
 
 /* =====================================================================
@@ -485,6 +512,14 @@ const SHOP = {
     $$(".js-reviews").forEach((a) => { a.href = SHOP.reviewsUrl; a.target = "_blank"; a.rel = "noopener"; });
     $$(".js-newtab").forEach((n) => { n.textContent = " " + tx.newTab; });
     $$(".js-phone").forEach((n) => { n.replaceChildren(ltr(SHOP.phoneDisplay)); });
+
+    const contactRows = $(".js-contacts");
+    if (contactRows) contactRows.replaceChildren(...(SHOP.contacts || []).map((contact) =>
+      el("p", null, [
+        document.createTextNode(contact[lang] + " "),
+        el("a", { href: contact.href }, [ltr(contact.display)]),
+      ])
+    ));
 
     document.title = tx.pageTitle;
     const md = $('meta[name="description"]');
